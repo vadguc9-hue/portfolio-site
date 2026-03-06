@@ -1,0 +1,6 @@
+# Ignore system files
+.DS_Store
+*.log
+
+# Ignore IDE files (if using VSCode, for example)
+.vscode/
